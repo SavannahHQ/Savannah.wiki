@@ -1,4 +1,2 @@
-* [User Documentation](documentation/sitemap)
-* Community account management
-  * Change Name
-  * Change Icon
+* [ ] [User Documentation](documentation/sitemap)
+* [x] Community account management
