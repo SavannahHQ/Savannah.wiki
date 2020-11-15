@@ -1,2 +1,2 @@
-* [ ] [User Documentation](../sitemap)
+* [ ] [User Documentation](./sitemap)
 * [x] Community account management
