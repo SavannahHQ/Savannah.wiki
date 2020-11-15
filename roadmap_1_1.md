@@ -36,5 +36,4 @@
   * Add more info to “what you missed” emails
     * Watched member activity
     * New contributions
-* Manual Entry option for Members
 * Improve responsive layouts on mobile devices
