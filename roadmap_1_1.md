@@ -1,6 +1,6 @@
 * Timezone localization
 * Language localization
-  * Expand and improve the Tasks feature
+* Expand and improve the Tasks feature
   * Notifications on due tasks
   * Email reminders in soon to be due tasks
   * Improve stakeholder selection
