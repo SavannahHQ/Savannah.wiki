@@ -15,6 +15,7 @@
   * Pending Tasks
 * Manager dashboard
   * Tasks
+  * Notes
   * Notifications
   * Gift checkin
   * Personal connections
