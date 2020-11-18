@@ -38,3 +38,4 @@
     * Watched member activity
     * New contributions
 * Improve responsive layouts on mobile devices
+* Zapier integration
