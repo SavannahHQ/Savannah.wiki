@@ -8,7 +8,7 @@
 * Dashboards
   * Members
   * Conversations
-  * Contribtutions
+  * Contributions
   * Connections
 * Managing Members
   * Profiles
