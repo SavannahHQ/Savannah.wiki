@@ -4,6 +4,7 @@
   * Community Setup
   * Manager Dashboard *(coming in 1.1)*
   * User Preferences
+  * Billing Management
 * Dashboards
   * Members
   * Conversations
