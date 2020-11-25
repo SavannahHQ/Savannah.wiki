@@ -39,3 +39,7 @@
     * New contributions
 * Improve responsive layouts on mobile devices
 * Zapier integration
+* Improve Contributions dashboard
+  * New vs. Returning Contributors
+  * Contributions by tag
+  * Contributions by role
