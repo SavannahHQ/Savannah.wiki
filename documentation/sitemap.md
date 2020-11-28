@@ -30,9 +30,11 @@
   * Connections Network
 * Administration
   * Sources & Channels
+    * API Integrations
   * Tags
   * Projects
   * Managers
   * Gifts
   * Reports
-* API Sources
+* Billing
+  * Cancellation Policy
