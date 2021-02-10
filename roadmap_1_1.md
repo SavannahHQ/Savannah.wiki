@@ -14,31 +14,33 @@
   * Filter by timespan
   * Pending Tasks
 * Manager dashboard
-  * Tasks
-  * Notes
-  * Notifications
-  * Gift checkin
-  * Personal connections
-  * Recent chats
+  * ~~Tasks~~
+  * **Notes**
+  * ~~Gift checkin~~
+  * ~~Personal connections~~
+  * ~~Recent chats~~
 * New Plugins
   * Meetup
   * Facebook (Groups)
   * Twitter
-  * StackOverflow
+  * ~~StackOverflow~~
 * Improve data import
   * Decrease time-to-first-import for new Sources
   * Increase first-import history to 12 months
 * Track Member Company
-  * Match via email domain name
-  * Mark a Company for Staff
-    * Auto-assign Staff role to matched Members
+  * ~~Match via email domain name~~
+  * ~~Mark a Company for Staff~~
+    * ~~Auto-assign Staff role to matched Members~~
+  * Company Tags
+    * ~~Auto-assign tags to matched Members~~
+    * **Multiple tags per Company**
 * Emails
   * Add basic styling & branding
   * Add more info to “what you missed” emails
     * Watched member activity
     * New contributions
 * Improve responsive layouts on mobile devices
-* Zapier integration
+* ~~Zapier integration~~
 * Improve Contributions dashboard
   * New vs. Returning Contributors
   * Contributions by tag
