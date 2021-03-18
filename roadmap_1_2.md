@@ -1,7 +1,8 @@
 * Navigation refactor
 * Improve page filtering
   * Filter Conversations and Contributions by Source/Channel
-  * Filter Contributions by ContributionType
+  * ~~Filter Contributions by ContributionType~~
+  * ~~Filter Members by Company~~
   * Improve custom timespan picker
 * More Reporting options
   * Event/Promotion Impact Report
