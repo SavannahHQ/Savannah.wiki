@@ -1,3 +1,6 @@
+* Free tier (with TBD restrictions on imports)
+* Tracking Community-qualified leads
+  * Integration with traditional CRMs
 * Timezone localization
 * Language localization
 * Expand and improve the Tasks feature
