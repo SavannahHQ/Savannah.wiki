@@ -2,17 +2,17 @@
 * Language localization
 * Expand and improve the Tasks feature
   * Notifications on due tasks
-  * Email reminders in soon to be due tasks
+  * ~~Email reminders in soon to be due tasks~~
   * Improve stakeholder selection
   * Ical feed for calendar integrations
 * Member Profile redesign
-  * Add top/recent connections
-  * Add Conversations by Tag chart
-  * Show activity as a timeline
-    * Include participants
+  * ~~Add top/recent connections~~
+  * ~~Add Conversations by Tag chart~~
+  * ~~Show activity as a timeline~~
+    * ~~Include participants~~
     * Inline notes
   * Filter by timespan
-  * Pending Tasks
+  * ~~Pending Tasks~~
 * Manager dashboard
   * ~~Tasks~~
   * **Notes**
@@ -37,7 +37,8 @@
 * Emails
   * Add basic styling & branding
   * Add more info to “what you missed” emails
-    * Watched member activity
+    * ~~Watched member activity~~
+    * ~~Upcoming and past due tasks~~
     * New contributions
 * Improve responsive layouts on mobile devices
 * ~~Zapier integration~~
