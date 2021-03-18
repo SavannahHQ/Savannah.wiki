@@ -1,4 +1,10 @@
-* Free tier (with TBD restrictions on imports)
+* Free tier with limits
+  * 1 Manager
+  * 3 Sources
+  * 3 Projects
+  * 5 Tags
+  * Limited history
+  * No sales-crm integration
 * Tracking Community-qualified leads
   * Integration with traditional CRMs
 * Timezone localization
