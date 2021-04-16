@@ -13,7 +13,7 @@
   * Notifications on due tasks
   * ~~Email reminders in soon to be due tasks~~
   * Improve stakeholder selection
-  * Ical feed for calendar integrations
+  * ~~Ical feed for calendar integrations~~
 * Member Profile redesign
   * ~~Add top/recent connections~~
   * ~~Add Conversations by Tag chart~~
