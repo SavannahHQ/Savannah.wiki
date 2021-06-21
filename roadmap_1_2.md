@@ -1,6 +1,7 @@
 * Navigation refactor
 * Improve page filtering
-  * Filter Conversations and Contributions by Source/Channel
+  * F~~ilter Conversations and Contributions by Source~~
+  * Filter Conversations and Contributions by Channel
   * ~~Filter Contributions by ContributionType~~
   * ~~Filter Members by Company~~
   * Improve custom timespan picker
