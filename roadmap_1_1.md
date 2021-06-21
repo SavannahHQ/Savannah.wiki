@@ -3,7 +3,6 @@
   * ~~3 Sources~~
   * ~~3 Projects~~
   * ~~5 Tags~~
-  * Limited history
   * No sales-crm integration
 * Tracking Community-qualified leads
   * Integration with traditional CRMs
@@ -33,9 +32,9 @@
   * Facebook (Groups)
   * Twitter
   * ~~StackOverflow~~
-* Improve data import
-  * Decrease time-to-first-import for new Sources
-  * Increase first-import history to 12 months
+* ~~Improve data import~~
+  * ~~Decrease time-to-first-import for new Sources~~
+  * ~~Increase first-import history to 12 months~~
 * Track Member Company
   * ~~Match via email domain name~~
   * ~~Mark a Company for Staff~~
