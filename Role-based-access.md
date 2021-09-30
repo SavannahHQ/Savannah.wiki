@@ -24,7 +24,7 @@
  * Accept/reject all Suggestions
 
 
-## Manager
+## Manager (default)
 
  * View/set Members' physical mailing address
  * Add/invite/remove Account Managers
